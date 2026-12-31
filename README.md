@@ -35,32 +35,20 @@
 </table>
 
 <p align="center">
+  <kbd>F6</kbd>, <kbd>F7</kbd> e <kbd>F9</kbd> são os atalhos de início padrão.<br>
+  Quer usar outras teclas? Troque os atalhos em <strong>Configurações → Atalhos globais</strong>.<br>
   Use o mesmo atalho para iniciar, pausar ou continuar.<br>
   <kbd>F8</kbd> <strong>para tudo</strong> e me dá uma folguinha. 💤
 </p>
 
 ---
 
-**Primeiro teste?** Abra um documento em branco e aperte **F7**. Por padrão, eu repito a tecla **R** a cada 100 ms. Use **F8** antes de trocar de janela.
+**Primeiro teste?** Abra um documento em branco e use o atalho do **Auto Keyboard** (**F7** por padrão). Eu começo repetindo a tecla **R** a cada 100 ms. Use **F8** antes de trocar de janela.
 
 <details>
 <summary>Onde ficam minhas macros?</summary>
 
 As macros que você salvar, as preferências e o histórico ficam no seu PC, em `%LOCALAPPDATA%\Motio\perfil.xml`. A gravação captura cliques e teclas na janela escolhida. Pause antes de digitar senhas.
-
-</details>
-
-<details>
-<summary>Quero compilar o MOTIO</summary>
-
-O projeto usa C# e WPF no Windows, com o compilador do .NET Framework 4.x. Na pasta do projeto, execute no PowerShell
-
-```powershell
-.\build.cmd
-.\build.cmd test
-```
-
-O aplicativo fica em `bin\Motio.exe`. A [folha de poses](Assets/Mia.png) e as [animações da Mia](UI/Mascot.cs) também estão no projeto.
 
 </details>
 
