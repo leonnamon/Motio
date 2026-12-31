@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/leonnamon/Motio/raw/main/dist/MOTIO-v0.1.0-Windows.zip">↓ Baixar o MOTIO para Windows</a></strong> · v0.1.0<br>
-  <sub>Extraia o ZIP e abra <code>Motio.exe</code>. Não precisa instalar.</sub>
+  <a href="https://raw.githubusercontent.com/leonnamon/Motio/main/dist/Motio.exe"><img src="docs/baixar.svg" width="296" alt="Baixar o MOTIO para Windows · v0.1.0 · .exe"></a><br>
+  <sub>É só abrir <a href="https://raw.githubusercontent.com/leonnamon/Motio/main/dist/Motio.exe"><code>Motio.exe</code></a>. Não precisa instalar.</sub>
 </p>
 
 <table align="center">
@@ -44,6 +44,17 @@
 ---
 
 **Primeiro teste?** Abra um documento em branco e use o atalho do **Auto Keyboard** (**F7** por padrão). Eu começo repetindo a tecla **R** a cada 100 ms. Use **F8** antes de trocar de janela.
+
+<details>
+<summary>Como conferir o download?</summary>
+
+O executável portátil da versão 0.1.0 não tem assinatura digital. Para conferir o arquivo, abra o PowerShell na pasta onde salvou o MOTIO e execute `Get-FileHash .\Motio.exe -Algorithm SHA256`. O resultado deve ser igual a este valor.
+
+```text
+4DAADC1F7A4ED61E1CEA4BC8D81248DEA8B6E15FAA52C5B9F6178B400FEC3235
+```
+
+</details>
 
 <details>
 <summary>Onde ficam minhas macros?</summary>
